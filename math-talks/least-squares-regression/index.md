@@ -1,17 +1,17 @@
 ---
 layout: default
-title: "Least Squares and Linear Regression"
+title: "Least Squares, Regression and Correlation"
 permalink: /math-talks/least-squares-regression/
 toc: true
 ---
 
-# Least Squares and Linear Regression
+# Least Squares, Regression and Correlation
 
-## 1 Least squares and linear regression
+## 1 Least Squares and Linear Regression
 
 Given $$n$$ observations $$(x_1,y_1),\ldots,(x_n,y_n)$$, how do we choose the straight line that best fits the data? We first need a way to compare two candidate lines.
 
-### 1.1 Residuals and squared error
+### 1.1 Residuals and Squared Error
 
 A line with slope $$m$$ and intercept $$b$$ predicts $$\hat y_i=mx_i+b$$. The **residual** is the signed vertical difference between the observation and the prediction,
 
@@ -29,7 +29,7 @@ $$
 
 Squaring prevents cancellation and gives greater weight to large errors. Doubling a residual multiplies its contribution by four.
 
-### 1.2 Finding the least-squares line
+### 1.2 Finding the Least-Squares Line
 
 Expanding each square and collecting like terms gives
 
@@ -103,7 +103,7 @@ m=\frac{\overline{xy}-\bar x\bar y}
 }
 $$
 
-### 1.3 Why this point is a minimum
+### 1.3 Why This Point Is a Minimum
 
 Zero partial derivatives alone do not guarantee a minimum. Here the normal equations give us two useful identities for the fitted residuals,
 
@@ -127,7 +127,7 @@ $$
 
 Equality requires $$hx_i+k=0$$ for every observation. If two $$x_i$$ values differ, subtracting the corresponding equations forces $$h=0$$, and hence $$k=0$$. The minimum is therefore unique.
 
-### 1.4 A worked example
+### 1.4 A Worked Example
 
 Consider the points $$(0,1)$$, $$(1,2)$$ and $$(2,4)$$. The four quantities needed to fit the line are
 
@@ -166,9 +166,9 @@ $$
 \left(-\frac13\right)^2+\left(\frac16\right)^2=\frac16.
 $$
 
-## 2 Measuring the quality of a fit
+## 2 Measuring the Quality of a Fit
 
-### 2.1 The coefficient of determination
+### 2.1 The Coefficient of Determination
 
 How much do we gain by using $$x$$ to predict $$y$$? Without $$x$$, we could predict the same constant $$c$$ for every observation. Its squared error is
 
@@ -204,7 +204,7 @@ $$
 
 Using the fitted line reduces the squared error by about $$96.4\%$$ compared with predicting the mean. This percentage measures the fraction of observed variation explained by the fitted line. It gives neither the probability of a correct prediction nor evidence of causation.
 
-### 2.2 Root mean square deviation
+### 2.2 Root Mean Square Deviation
 
 While $$R^2$$ measures relative improvement, the **root mean square deviation** (RMSD), also called RMSE, measures error in the original units of $$y$$. We average the squared residuals and take the square root,
 
@@ -229,11 +229,11 @@ $$
 
 For the same three points, $$s=\sqrt{1/6}\approx 0.408$$.
 
-### 2.3 What a residual plot can reveal
+### 2.3 What a Residual Plot Can Reveal
 
 Plotting $$e_i$$ against $$x_i$$ helps us see patterns that a single number can hide. A U-shaped pattern means the line tends to underestimate $$y$$ at both ends and overestimate it in the middle. A curve may capture this pattern better. Even a high $$R^2$$ cannot rule out such systematic errors.
 
-## 3 Covariance and the regression slope
+## 3 Covariance and the Regression Slope
 
 Variance measures how far a variable tends to lie from its mean. **Covariance** measures how two variables vary together. For random variables $$X$$ and $$Y$$ with finite variances, write $$\mu_X=E[X]$$ and $$\mu_Y=E[Y]$$. Then
 
@@ -250,7 +250,7 @@ When both observations lie above their respective means or both lie below, their
 
 Zero covariance can coexist with a perfect nonlinear relationship. If $$X$$ takes the values $$-1,0,1$$ with equal probability and $$Y=X^2$$, then $$E[X]=E[XY]=0$$. Hence the covariance is zero even though $$X$$ determines $$Y$$ exactly.
 
-### 3.1 Recognizing the slope formula
+### 3.1 Recognizing the Slope Formula
 
 Give each observed pair probability $$1/n$$. The resulting covariance and variance are
 
@@ -273,7 +273,7 @@ $$
 \boxed{m=\frac{s_{xy}}{s_x^2}.}
 $$
 
-### 3.2 Correlation and the meaning of $$R^2$$
+### 3.2 Correlation and the Meaning of $$R^2$$
 
 Changing the unit of $$x$$ from metres to centimetres multiplies its numerical values and the covariance by $$100$$. Dividing by both sample standard deviations removes this dependence on units. When $$s_x,s_y>0$$, the **Pearson correlation coefficient** is
 
