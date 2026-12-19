@@ -32,3 +32,4 @@ permalink: /math-talks/
 - [Introduction to Graph Theory — Ramsey Numbers (2026-10-26)](/math-talks/ramsey-numbers/)
 - [Lights Out 关灯游戏：模二运算与线性代数 (2026-11-02)](/math-talks/lights-out-linear-algebra/)
 - [Elementary Abstract Algebra: Groups, Rings and Fields (2026-12-07)](/math-talks/elementary-abstract-algebra/)
+- [Least Squares, Regression and Correlation (2026-12-14)](/math-talks/least-squares-regression/)
