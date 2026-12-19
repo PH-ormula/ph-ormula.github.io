@@ -16,6 +16,6 @@ The election for the club core members of 2026 just ended, here are the final re
 
 ## Latest Math Talk
 
-[Elementary Abstract Algebra: Groups, Rings and Fields (2026-12-07)](/math-talks/elementary-abstract-algebra/)
+[Least Squares and Linear Regression (2026-12-14)](/math-talks/least-squares-regression/)
 
 ![](/images/qr-code-2026-first.png){: width="75%"}
