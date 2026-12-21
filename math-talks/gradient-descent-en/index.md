@@ -1,12 +1,12 @@
 ---
 layout: default
-title: "Gradient Descent"
+title: "Gradient Descent: From Derivatives to Convergence"
 lang: en
 permalink: /math-talks/gradient-descent-en/
 toc: true
 ---
 
-# Gradient Descent
+# Gradient Descent: From Derivatives to Convergence
 
 ## 1. Fitting a function to data
 

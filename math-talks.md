@@ -33,4 +33,4 @@ permalink: /math-talks/
 - [Lights Out 关灯游戏：模二运算与线性代数 (2026-11-02)](/math-talks/lights-out-linear-algebra/)
 - [Elementary Abstract Algebra: Groups, Rings and Fields (2026-12-07)](/math-talks/elementary-abstract-algebra/)
 - [Least Squares, Regression and Correlation (2026-12-14)](/math-talks/least-squares-regression/)
-- [Gradient Descent](/math-talks/gradient-descent-en/)
+- [Gradient Descent: From Derivatives to Convergence (2026-12-21)](/math-talks/gradient-descent-en/)
